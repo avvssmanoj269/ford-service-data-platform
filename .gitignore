@@ -1,0 +1,34 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+env/
+
+# Environment variables
+.env
+
+# Logs
+logs/
+*.log
+
+# Local data outputs
+data/bronze/
+data/silver/
+data/gold/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# dbt
+dbt_ford_service/target/
+dbt_ford_service/dbt_packages/
+dbt_ford_service/logs/
+
+# Airflow
+airflow/logs/
+airflow/plugins/

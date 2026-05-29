@@ -1,0 +1,16 @@
+pandas
+numpy
+faker
+python-dotenv
+pyyaml
+sqlalchemy
+pymysql
+boto3
+pyarrow
+pyspark
+snowflake-connector-python
+snowflake-sqlalchemy
+great-expectations
+pytest
+dbt-core
+dbt-snowflake

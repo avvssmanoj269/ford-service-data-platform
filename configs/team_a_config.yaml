@@ -1,0 +1,33 @@
+project:
+  name: ford_service_data_platform
+  team: team_a_customer_vehicle_service_booking
+  environment: dev
+
+mysql:
+  database: ford_team_a_source
+  tables:
+    - customers
+    - vehicles
+    - service_centers
+    - booking_channels
+    - booking_requests
+
+s3:
+  bucket: ford-service-data-platform
+  bronze_prefix: bronze/team_a_customer_booking
+  silver_prefix: silver/team_a_customer_booking
+  gold_prefix: gold/team_a_customer_booking
+
+snowflake:
+  database: FORD_SERVICE_DW
+  raw_schema: RAW
+  staging_schema: STAGING
+  marts_schema: MARTS
+
+data_quality:
+  required_tables:
+    - customers
+    - vehicles
+    - service_centers
+    - booking_channels
+    - booking_requests
